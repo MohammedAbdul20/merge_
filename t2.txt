@@ -1,3 +1,3 @@
 Git is a disturbuted version control system
 GitHub is buitl on top of git 
-GitHub was later acquired by Microslop.
+GitHub was later acquired by Microsoft.
